@@ -1,0 +1,57 @@
+{
+  "total": 38,
+  "correct": 33,
+  "accuracy_percent": 86.84,
+  "per_category": {
+    "admissions": {
+      "correct": 5,
+      "total": 5,
+      "accuracy_percent": 100.0
+    },
+    "fee": {
+      "correct": 4,
+      "total": 4,
+      "accuracy_percent": 100.0
+    },
+    "exams": {
+      "correct": 3,
+      "total": 5,
+      "accuracy_percent": 60.0
+    },
+    "hostel": {
+      "correct": 3,
+      "total": 3,
+      "accuracy_percent": 100.0
+    },
+    "library": {
+      "correct": 2,
+      "total": 3,
+      "accuracy_percent": 66.7
+    },
+    "transport": {
+      "correct": 1,
+      "total": 2,
+      "accuracy_percent": 50.0
+    },
+    "facilities": {
+      "correct": 3,
+      "total": 3,
+      "accuracy_percent": 100.0
+    },
+    "portal": {
+      "correct": 2,
+      "total": 3,
+      "accuracy_percent": 66.7
+    },
+    "departments": {
+      "correct": 5,
+      "total": 5,
+      "accuracy_percent": 100.0
+    },
+    "general": {
+      "correct": 5,
+      "total": 5,
+      "accuracy_percent": 100.0
+    }
+  }
+}

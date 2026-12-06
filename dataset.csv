@@ -1,0 +1,49 @@
+id,category,source,question,answer
+1,Admissions,FAQ,How do I apply for admission?,"Apply online at ilmut.edu.pk/admissions. Submit matric & intermediate certificates, CNIC copy, and 2 passport photos. Applications are reviewed on a rolling basis."
+2,Admissions,FAQ,What is the last date for admission?,Fall semester admissions close August 31st. Spring semester closes January 15th. Check the portal for the latest updates.
+3,Admissions,FAQ,What are the merit criteria?,Merit = Intermediate marks (70%) + Entry Test score (30%). Minimum 60% in intermediate is required.
+4,Admissions,FAQ,Is there an entry test?,"Yes. The IUT Entry Test covers Mathematics, English, and subject-specific topics. Held on campus every June and December."
+5,General,FAQ,What programs are offered?,"IUT offers BS, MS, and PhD programs across 7 departments: CS, SE, EE, ME, BBA, Mathematics, and Social Sciences."
+6,General,FAQ,What is the duration of a BS program?,"BS programs are 4 years (8 semesters), requiring 130-136 credit hours depending on the department."
+7,Fee & Finance,FAQ,What is the fee structure?,"BS Engineering: Rs. 45,000/semester. BS Computer Science/SE: Rs. 40,000/semester. BBA: Rs. 35,000/semester. Arts & Sciences: Rs. 28,000/semester."
+8,Admissions,FAQ,Are there scholarships?,"Yes. IUT offers need-based scholarships (up to 100% tuition waiver), merit scholarships (top 5% of each batch), and HEC/PM scholarships. Apply at the Financial Aid Office."
+9,Fee & Finance,FAQ,What is the fee deadline?,Fee must be paid within the first 2 weeks of semester. Rs. 100/day fine applies after the deadline.
+10,Admissions,FAQ,Can I pay fee in installments?,"Yes. Two installments per semester are allowed. Apply before the semester starts at the Accounts Office, Block F."
+11,Exams & Academics,FAQ,When are the final exams?,Fall exams: January. Spring exams: June. Schedule is posted on the portal 2 weeks before exams.
+12,Exams & Academics,FAQ,What is the attendance requirement?,"75% minimum attendance per course. Below this, you cannot sit in finals. Medical exemptions require documentation from the campus doctor."
+13,General,FAQ,What is the grading system?,"A=4.0, B=3.0, C=2.0, D=1.0, F=0.0. Minimum 2.0 CGPA required to remain enrolled. Dean's list requires 3.5+."
+14,IT & Portal,FAQ,How do I add or drop a course?,"Course changes allowed in the first 2 weeks of semester via the Student Portal or Academic Office, Block A."
+15,Admissions,FAQ,How do I apply for re-checking?,"Apply within 1 week of result announcement at the Examination Office, Block F. Fee: Rs. 500 per paper."
+16,Exams & Academics,FAQ,How do I get my transcript?,Request at the Examination Office or through the portal. Processing: 5-7 working days. Cost: Rs. 300 per copy.
+17,General,FAQ,When does the semester start?,Fall semester: early September. Spring semester: early February. Exact dates on the academic calendar at ilmut.edu.pk.
+18,Admissions,FAQ,Is hostel available?,Yes. Separate hostels for male and female students. Capacity is limited - apply early through Student Affairs Office.
+19,Fee & Finance,FAQ,What is the hostel fee?,"Rs. 12,000/month including 3 meals/day. Rs. 8,000/month for accommodation-only option."
+20,Hostel,FAQ,What are the hostel rules?,10 PM curfew for all residents. No guests in rooms. Cleanliness inspections weekly. Violations may result in hostel expulsion.
+21,Library,FAQ,What are the library timings?,Mon-Fri: 8 AM - 8 PM. Saturday: 9 AM - 5 PM. Closed Sundays and public holidays. Located in the Main Academic Block.
+22,Library,FAQ,How many books can I borrow?,Up to 3 books for 14 days. Fine: Rs. 10/day for overdue books. Final year students may borrow 5 books.
+23,Library,FAQ,Does the library have digital resources?,"Yes. HEC Digital Library, IEEE Xplore, Springer, and JSTOR are accessible via the portal with your student credentials."
+24,Fee & Finance,FAQ,Is transport available?,"Yes. University buses run on 8 city routes. Monthly fee: Rs. 2,500-Rs. 4,000 depending on route distance."
+25,Transport,FAQ,How do I register for transport?,"Visit the Transport Office with your student ID and fill the route form. Allocated on first-come, first-served basis."
+26,Campus Facilities,FAQ,What facilities are on campus?,"IUT campus has: cafeteria, sports complex, medical center, mosque, prayer rooms, student common rooms, career center, and 20+ specialized labs."
+27,Campus Facilities,FAQ,Is there a medical facility?,Yes. Campus medical center is open 9 AM - 5 PM weekdays. Basic care is free. Emergency on-call doctor available 24/7.
+28,Campus Facilities,FAQ,Where is the cafeteria?,"Main cafeteria is in the Student Center building. Serves desi meals, fast food, and snacks at subsidized rates. Open 8 AM - 7 PM."
+29,IT & Portal,FAQ,How do I access the student portal?,"Visit ilmut.edu.pk, click Student Portal. Login with your roll number and enrollment password. Change password on first login."
+30,IT & Portal,FAQ,I forgot my portal password.,"Click Forgot Password on the login page, enter your IUT email. Or visit IT Help Desk, Block F, Room 12."
+31,IT & Portal,FAQ,Is Wi-Fi available on campus?,Yes. Connect to 'IUT_Campus' network. Login with your student portal credentials. Speed: 100 Mbps shared.
+32,General,FAQ,What are the office hours?,"Administrative offices: Mon-Fri, 9 AM - 5 PM. Academic Block: 8 AM - 6 PM weekdays."
+33,IT & Portal,FAQ,How do I contact the help desk?,"Visit Admin Block, Room 101. Call: 051-1234567. Email: helpdesk@ilmut.edu.pk. Portal chat is also available."
+34,Transport,FAQ,Where is IUT located?,"Ilm University of Technology, University Road, Islamabad. Accessible by metro (Parade Ground station) and public transport."
+35,Fee & Finance,FAQ,How do I get a student ID?,Visit Student Affairs Office with your fee receipt and 2 passport photos after enrollment. Ready in 3-5 working days.
+36,IT & Portal,FAQ,How do I register a complaint?,"Submit via Student Portal under Complaint Cell, or visit Student Affairs Office, Block D. Anonymous complaints also accepted."
+37,Campus Facilities,FAQ,Is there a gym or sports facility?,"Yes. Sports complex includes a gym, cricket ground, basketball court, and badminton courts. Open to all enrolled students free of charge."
+38,IT & Portal,FAQ,What internship opportunities are available?,The Career Center (Block D) maintains partnerships with 50+ companies. Internship listings are posted on the portal every semester.
+39,Admissions,FAQ,How do I apply for a degree certificate?,Apply at the Examination Office after clearing all dues. Degree issuance takes 4-6 weeks. Convocation is held annually every March.
+40,IT & Portal,FAQ,What is the university email?,Every enrolled student gets an IUT email: rollnumber@ilmut.edu.pk. Activate it via the IT Help Desk or student portal.
+41,General,FAQ,Are there student clubs?,"Yes! IUT has 15+ student societies: coding club, entrepreneurship society, drama club, robotics team, literary society, and more. Join via the Student Affairs Office."
+42,Departments,Structured KB,Tell me about Computer Science department,"Computer Science (CS) — 1240 students, 28 faculty. Located in Block A. Chair: Dr. Ayesha Malik. Programs: BS Computer Science, MS Computer Science, PhD Computer Science. Labs: AI Lab, Network Lab, Software Engineering Lab. Min transfer CGPA: 2.5. Top-ranked dept; offers AI, Cybersecurity, and Data Science specializations."
+43,Departments,Structured KB,Tell me about Software Engineering department,"Software Engineering (SE) — 980 students, 22 faculty. Located in Block A. Chair: Dr. Usman Tariq. Programs: BS Software Engineering, MS Software Engineering. Labs: Development Lab, QA & Testing Lab. Min transfer CGPA: 2.5. Strong industry linkages; students complete real-world projects in final year."
+44,Departments,Structured KB,Tell me about Electrical Engineering department,"Electrical Engineering (EE) — 860 students, 25 faculty. Located in Block B. Chair: Dr. Tariq Mahmood. Programs: BS Electrical Engineering, MS Electrical Engineering. Labs: Electronics Lab, Power Systems Lab, Embedded Systems Lab. Min transfer CGPA: 2.5. Specializations in Power Systems and Embedded Systems."
+45,Departments,Structured KB,Tell me about Mechanical Engineering department,"Mechanical Engineering (ME) — 620 students, 18 faculty. Located in Block C. Chair: Dr. Bilal Chaudhry. Programs: BS Mechanical Engineering. Labs: CAD/CAM Lab, Thermodynamics Lab, Workshop. Min transfer CGPA: 2.5. Equipped with CAD/CAM lab and modern workshop facilities."
+46,Departments,Structured KB,Tell me about Business Administration department,"Business Administration (BBA) — 1100 students, 20 faculty. Located in Block D. Chair: Dr. Sana Rizvi. Programs: BBA, MBA, MS Management Sciences. Labs: Business Simulation Lab, Finance Lab. Min transfer CGPA: 2.0. Active entrepreneurship cell; partners with leading corporations for internships."
+47,Departments,Structured KB,Tell me about Mathematics department,"Mathematics (MATH) — 340 students, 12 faculty. Located in Block E. Chair: Dr. Nadia Hussain. Programs: BS Mathematics, MS Mathematics. Labs: Computing Lab. Min transfer CGPA: 2.0. Foundational support for all engineering programs."
+48,Departments,Structured KB,Tell me about Social Sciences department,"Social Sciences (SS) — 290 students, 10 faculty. Located in Block E. Chair: Dr. Farhan Qureshi. Programs: BS Psychology, BS Sociology. Labs: Psychology Lab. Min transfer CGPA: 2.0. Research-focused department with community outreach programs."
